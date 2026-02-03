@@ -1,0 +1,9 @@
+datasets/
+audio_dataset/
+audio_dataset_v1/
+
+.venv/
+venv/
+
+__pycache__/
+*.pyc
